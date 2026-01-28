@@ -1,0 +1,48 @@
+Riepilogo del dataset:
+Numero di feature per sample: 6
+Numero totale di elementi (samples): 6000
+Numero di impronte genuine (1): 3010
+Numero di impronte false (0): 2990
+Detailed Statistics for Each Feature:
+Feature 1:
+  Mean: 0.002
+  Median: 0.005
+  Variance: 1.001
+  Standard Deviation: 1.001
+  Min: -4.544
+  Max: 4.696
+Feature 2:
+  Mean: 0.005
+  Median: 0.012
+  Variance: 0.998
+  Standard Deviation: 0.999
+  Min: -4.059
+  Max: 4.569
+Feature 3:
+  Mean: -0.006
+  Median: -0.003
+  Variance: 1.002
+  Standard Deviation: 1.001
+  Min: -3.051
+  Max: 3.406
+Feature 4:
+  Mean: 0.001
+  Median: 0.012
+  Variance: 0.990
+  Standard Deviation: 0.995
+  Min: -3.504
+  Max: 3.252
+Feature 5:
+  Mean: -0.007
+  Median: -0.022
+  Variance: 1.001
+  Standard Deviation: 1.001
+  Min: -2.112
+  Max: 2.206
+Feature 6:
+  Mean: 0.009
+  Median: 0.033
+  Variance: 0.997
+  Standard Deviation: 0.999
+  Min: -2.173
+  Max: 2.375

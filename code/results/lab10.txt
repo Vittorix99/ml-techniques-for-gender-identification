@@ -1,0 +1,300 @@
+Training GMM
+========================================
+Components C0:  2 Components C1:  2
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.21599782386072708, DCF = 0.23371095750128004
+========================================
+Training GMM
+========================================
+Components C0:  2 Components C1:  4
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2233742959549411, DCF = 0.22550243215565793
+========================================
+Training GMM
+========================================
+Components C0:  2 Components C1:  8
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.18596390168970814, DCF = 0.21330965181771633
+========================================
+Training GMM
+========================================
+Components C0:  2 Components C1:  16
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.17009088581669224, DCF = 0.19799667178699437
+========================================
+Training GMM
+========================================
+Components C0:  2 Components C1:  32
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.18567588325652842, DCF = 0.2269105222734255
+========================================
+Training GMM
+========================================
+Components C0:  4 Components C1:  2
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.23172683051715307, DCF = 0.23569508448540707
+========================================
+Training GMM
+========================================
+Components C0:  4 Components C1:  4
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.21614183307731696, DCF = 0.23953533026113671
+========================================
+Training GMM
+========================================
+Components C0:  4 Components C1:  8
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1886520737327189, DCF = 0.20636520737327185
+========================================
+Training GMM
+========================================
+Components C0:  4 Components C1:  16
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1744751664106503, DCF = 0.18708397337429594
+========================================
+Training GMM
+========================================
+Components C0:  4 Components C1:  32
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1866679467485919, DCF = 0.23796722990271377
+========================================
+Training GMM
+========================================
+Components C0:  8 Components C1:  2
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1808435739887353, DCF = 0.19134024577572967
+========================================
+Training GMM
+========================================
+Components C0:  8 Components C1:  4
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.19586853558627756, DCF = 0.19886072708653355
+========================================
+Training GMM
+========================================
+Components C0:  8 Components C1:  8
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.17860343061955963, DCF = 0.19276433691756273
+========================================
+Training GMM
+========================================
+Components C0:  8 Components C1:  16
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.15264976958525345, DCF = 0.17249103942652327
+========================================
+Training GMM
+========================================
+Components C0:  8 Components C1:  32
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1754672299027138, DCF = 0.19034818228366615
+========================================
+Training GMM
+========================================
+Components C0:  16 Components C1:  2
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.16569060419866868, DCF = 0.1753232206861239
+========================================
+Training GMM
+========================================
+Components C0:  16 Components C1:  4
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.19177227342549924, DCF = 0.19177227342549924
+========================================
+Training GMM
+========================================
+Components C0:  16 Components C1:  8
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1754832309267793, DCF = 0.2049571172555044
+========================================
+Training GMM
+========================================
+Components C0:  16 Components C1:  16
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1631304403481823, DCF = 0.17660330261136714
+========================================
+Training GMM
+========================================
+Components C0:  16 Components C1:  32
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.17517921146953405, DCF = 0.19545250896057348
+========================================
+Training GMM
+========================================
+Components C0:  32 Components C1:  2
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2559843830005121, DCF = 0.259952636968766
+========================================
+Training GMM
+========================================
+Components C0:  32 Components C1:  4
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2460477470558116, DCF = 0.2824980798771121
+========================================
+Training GMM
+========================================
+Components C0:  32 Components C1:  8
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.21913402457757294, DCF = 0.2250864055299539
+========================================
+Training GMM
+========================================
+Components C0:  32 Components C1:  16
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.19375640040962622, DCF = 0.21799795186891963
+========================================
+Training GMM
+========================================
+Components C0:  32 Components C1:  32
+Model: GMM, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2337269585253456, DCF = 0.24988799283154123
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  2 Components C1:  2
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.24887992831541217, DCF = 0.2674411162314388
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  2 Components C1:  4
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.19898873527905786, DCF = 0.20990143369175626
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  2 Components C1:  8
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2039490527393753, DCF = 0.20890937019969277
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  2 Components C1:  16
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.15364183307731694, DCF = 0.17305107526881722
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  2 Components C1:  32
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.14357718894009214, DCF = 0.18098758320532515
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  4 Components C1:  2
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.15420186891961085, DCF = 0.16114631336405533
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  4 Components C1:  4
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.14810547875064006, DCF = 0.1686667946748592
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  4 Components C1:  8
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.14031298003072198, DCF = 0.1515136968766001
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  4 Components C1:  16
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1371927803379416, DCF = 0.1686667946748592
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  4 Components C1:  32
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1411610343061956, DCF = 0.16767473118279572
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  8 Components C1:  2
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.17617127496159754, DCF = 0.18737199180747569
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  8 Components C1:  4
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.15845814132104455, DCF = 0.18383576548899128
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  8 Components C1:  8
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.14626536098310292, DCF = 0.18085957501280078
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  8 Components C1:  16
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.13237647209421402, DCF = 0.1486815156169995
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  8 Components C1:  32
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.13124039938556067, DCF = 0.15165770609318996
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  16 Components C1:  2
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2039490527393753, DCF = 0.22167818740399386
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  16 Components C1:  4
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1963005632360471, DCF = 0.2049571172555044
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  16 Components C1:  8
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.19786866359447006, DCF = 0.21402969790066564
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  16 Components C1:  16
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.16215437788018433, DCF = 0.17689132104454683
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  16 Components C1:  32
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.16441052227342548, DCF = 0.1798675115207373
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  32 Components C1:  2
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.17476318484383, DCF = 0.19743663594470046
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  32 Components C1:  4
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1929083461341526, DCF = 0.19786866359447006
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  32 Components C1:  8
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1929083461341526, DCF = 0.19886072708653355
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  32 Components C1:  16
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.1849558371735791, DCF = 0.20694124423963137
+========================================
+Training GMMDiagonal
+========================================
+Components C0:  32 Components C1:  32
+Model: GMMDiagonal, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.17661930363543263, DCF = 0.19886072708653355
+========================================

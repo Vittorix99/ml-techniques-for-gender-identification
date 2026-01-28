@@ -1,0 +1,10 @@
+========================================
+LDA classifier with mean treshold:  -0.018534376786207174
+Accuracy on test set for LDA: 90.7%
+Error rate for LDA:  9.299999999999997%
+========================================
+========================================
+LDA classifier with best treshold: 0.02951475737868936
+Accuracy on test set fo: 90.5%
+Error rate for LDA:  9.5%
+========================================

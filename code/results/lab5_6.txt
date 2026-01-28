@@ -1,0 +1,298 @@
+Error rate on test set with MVG 7.000000000000001 %
+Error rate on test set with TMVG 9.3 %
+Error rate on test set with NBG 7.199999999999999 %
+=========================================================
+Covariance matrix for class 0
+          0         1         2         3         4         5
+0  0.600957  0.000052  0.019059  0.019253  0.012804 -0.013472
+1  0.000052  1.447225 -0.016134 -0.015856 -0.026453  0.022914
+2  0.019059 -0.016134  0.565349 -0.001843 -0.006914  0.016893
+3  0.019253 -0.015856 -0.001843  0.541615  0.005252  0.013572
+4  0.012804 -0.026453 -0.006914  0.005252  0.696068  0.015844
+5 -0.013472  0.022914  0.016893  0.013572  0.015844  0.686520
+=========================================================
+Covariance matrix for class 1
+          0         1         2         3         4         5
+0  1.448095 -0.014722  0.005570  0.015742  0.019497 -0.000177
+1 -0.014722  0.553391 -0.011217 -0.009065 -0.014659  0.016349
+2  0.005570 -0.011217  0.557480  0.027561 -0.003770 -0.014598
+3  0.015742 -0.009065  0.027561  0.569657 -0.011698  0.034993
+4  0.019497 -0.014659 -0.003770 -0.011698  1.342018  0.016945
+5 -0.000177  0.016349 -0.014598  0.034993  0.016945  1.303719
+=========================================================
+The correlation matrix is:
+[[ 1.          0.00492881  0.01506486  0.02614739  0.02292372 -0.0022274 ]
+ [ 0.00492881  1.         -0.00538247 -0.01402885 -0.00261729 -0.00553604]
+ [ 0.01506486 -0.00538247  1.          0.02431756 -0.01884507  0.01783267]
+ [ 0.02614739 -0.01402885  0.02431756  1.          0.0117159   0.02598479]
+ [ 0.02292372 -0.00261729 -0.01884507  0.0117159   1.          0.01733017]
+ [-0.0022274  -0.00553604  0.01783267  0.02598479  0.01733017  1.        ]]
+The correlation matrix is:
+[[ 1.          0.00644861 -0.00371033  0.01467296  0.00414713 -0.01798088]
+ [ 0.00644861  1.         -0.01522971 -0.0120635  -0.00731878  0.0049587 ]
+ [-0.00371033 -0.01522971  1.          0.0204442   0.00547089 -0.02183599]
+ [ 0.01467296 -0.0120635   0.0204442   1.         -0.00337567  0.02419523]
+ [ 0.00414713 -0.00731878  0.00547089 -0.00337567  1.         -0.00701912]
+ [-0.01798088  0.0049587  -0.02183599  0.02419523 -0.00701912  1.        ]]
+=========================================================
+Make classification without feature 5 6
+Error rate on test set with MVG 7.95 %
+Error rate on test set with Tied MVG 9.5 %
+Error rate on test set with NBG 7.6499999999999995 %
+=========================================================
+Reduce Dataset Statistics Features 1 2
+Detailed Statistics for Each Feature:
+Feature 1:
+  Mean: 0.002
+  Median: 0.005
+  Variance: 1.001
+  Standard Deviation: 1.001
+  Min: -4.544
+  Max: 4.696
+Feature 2:
+  Mean: 0.005
+  Median: 0.012
+  Variance: 0.998
+  Standard Deviation: 0.999
+  Min: -4.059
+  Max: 4.569
+=========================================================
+Make classification with features 1 2
+Error rate on test set with MVG 36.5 %
+Error rate on test set with Tied MVG 49.45 %
+Error rate on test set with NBG 36.3 %
+=========================================================
+Reduce Dataset Statistics Features 3 4
+Detailed Statistics for Each Feature:
+Feature 1:
+  Mean: -0.006
+  Median: -0.003
+  Variance: 1.002
+  Standard Deviation: 1.001
+  Min: -3.051
+  Max: 3.406
+Feature 2:
+  Mean: 0.001
+  Median: 0.012
+  Variance: 0.990
+  Standard Deviation: 0.995
+  Min: -3.504
+  Max: 3.252
+=========================================================
+Make classification with features 3 4
+Error rate on test set with MVG 9.45 %
+Error rate on test set with Tied MVG 9.4 %
+Error rate on test set with NBG 9.45 %
+=========================================================
+Error rate on test set with MVG + PCA 1-> error: 9.25 %
+Error rate on test set with MVG + PCA 2-> error: 8.799999999999999 %
+Error rate on test set with MVG + PCA 3-> error: 8.799999999999999 %
+Error rate on test set with MVG + PCA 4-> error: 8.05 %
+Error rate on test set with MVG + PCA 5-> error: 7.1 %
+Error rate on test set with MVG + PCA 6-> error: 7.000000000000001 %
+=========================================================
+Error rate on test set with TMVG + PCA 1-> error: 9.35 %
+Error rate on test set with TMVG + PCA 2-> error: 9.25 %
+Error rate on test set with TMVG + PCA 3-> error: 9.25 %
+Error rate on test set with TMVG + PCA 4-> error: 9.25 %
+Error rate on test set with TMVG + PCA 5-> error: 9.3 %
+Error rate on test set with TMVG + PCA 6-> error: 9.3 %
+=========================================================
+Error rate on test set with NBG + PCA 1-> error: 9.25 %
+Error rate on test set with NBG + PCA 2-> error: 8.85 %
+Error rate on test set with NBG + PCA 3-> error: 9.0 %
+Error rate on test set with NBG + PCA 4-> error: 8.85 %
+Error rate on test set with NBG + PCA 5-> error: 8.75 %
+Error rate on test set with NBG + PCA 6-> error: 8.9 %
+For Application (0.5, 1, 1) Effective prior: 0.5
+For Application (0.9, 1, 1) Effective prior: 0.9
+For Application (0.1, 1, 1) Effective prior: 0.1
+For Application (0.5, 1, 9) Effective prior: 0.1
+For Application (0.5, 9, 1) Effective prior: 0.9
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.13016833077316947, DCF = 0.13992895545314898
+Model: MVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.34230990783410137, DCF = 0.40005760368663595
+Model: MVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2629128264208909, DCF = 0.3051395289298515
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=9)
+Min Dcf = 0.262912826420891, DCF = 0.3051395289298515
+Model: MVG, Application Point: (p1=0.5, Cfn=9, Cfp=1)
+Min Dcf = 0.34230990783410137, DCF = 0.4000576036866359
+=========================================================
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.18124359959037378, DCF = 0.18602790578597028
+Model: TiedMVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4421082949308756, DCF = 0.46255760368663595
+Model: TiedMVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.36283922171018945, DCF = 0.4060579877112135
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=9)
+Min Dcf = 0.36283922171018945, DCF = 0.40605798771121354
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=9, Cfp=1)
+Min Dcf = 0.44210829493087556, DCF = 0.4625576036866359
+=========================================================
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.1311283922171019, DCF = 0.14392921146953405
+Model: NBG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.3509504608294931, DCF = 0.38925691244239635
+Model: NBG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.25696044546851, DCF = 0.30216333845366106
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=9)
+Min Dcf = 0.25696044546851, DCF = 0.30216333845366106
+Model: NBG, Application Point: (p1=0.5, Cfn=9, Cfp=1)
+Min Dcf = 0.3509504608294931, DCF = 0.3892569124423963
+=========================================================
+=========================================================
+Pca with m=1:
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.17690732206861237, DCF = 0.18500384024577574
+Model: MVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4341877880184332, DCF = 0.47753456221198154
+Model: MVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3686475934459805, DCF = 0.39698540706605223
+Pca with m=2:
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.17308307731694828, DCF = 0.17599526369687662
+Model: MVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4383640552995392, DCF = 0.44340437788018433
+Model: MVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.35264656938044037, DCF = 0.3879128264208909
+Pca with m=3:
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.17343509984639016, DCF = 0.17589925755248337
+Model: MVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4392281105990784, DCF = 0.46802995391705066
+Model: MVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.35632680491551455, DCF = 0.3879128264208909
+Pca with m=4:
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.15372183819764465, DCF = 0.1609383000512033
+Model: MVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4150345622119816, DCF = 0.45982142857142855
+Model: MVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3011872759856631, DCF = 0.352902585765489
+Pca with m=5:
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.13314452124935997, DCF = 0.141913082437276
+Model: MVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.35123847926267276, DCF = 0.39804147465437795
+Model: MVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.27382552483358935, DCF = 0.30414746543778803
+Pca with m=6:
+Model: MVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.13016833077316947, DCF = 0.13992895545314898
+Model: MVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.34230990783410137, DCF = 0.40005760368663595
+Model: MVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.2629128264208909, DCF = 0.3051395289298515
+=========================================================
+Pca with m=1:
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.17690732206861237, DCF = 0.1870199692780338
+Model: TiedMVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4341877880184332, DCF = 0.48055875576036866
+Model: TiedMVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3686475934459805, DCF = 0.40208973374295953
+Pca with m=2:
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.1788594470046083, DCF = 0.1850358422939068
+Model: TiedMVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4351958525345622, DCF = 0.4785426267281106
+Model: TiedMVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.36298323092677925, DCF = 0.39599334357398874
+Pca with m=3:
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.18301971326164873, DCF = 0.18500384024577574
+Model: TiedMVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4341877880184332, DCF = 0.45650921658986177
+Model: TiedMVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3680875576036866, DCF = 0.4081861239119303
+Pca with m=4:
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.18210765488991296, DCF = 0.18501984126984128
+Model: TiedMVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.44412442396313373, DCF = 0.46154953917050695
+Model: TiedMVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3609991039426523, DCF = 0.403081797235023
+Pca with m=5:
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.1811635944700461, DCF = 0.18604390681003585
+Model: TiedMVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.44513248847926273, DCF = 0.46255760368663595
+Model: TiedMVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.36482334869431643, DCF = 0.40506592421915
+Pca with m=6:
+Model: TiedMVG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.18124359959037378, DCF = 0.18602790578597028
+Model: TiedMVG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4421082949308756, DCF = 0.46255760368663595
+Model: TiedMVG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.36283922171018945, DCF = 0.4060579877112135
+=========================================================
+Pca with m=1:
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.17690732206861237, DCF = 0.18500384024577574
+Model: NBG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4341877880184332, DCF = 0.47753456221198154
+Model: NBG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3686475934459805, DCF = 0.39698540706605223
+Pca with m=2:
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.1710189452124936, DCF = 0.17697132616487454
+Model: NBG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.432315668202765, DCF = 0.4423963133640553
+Model: NBG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.35618279569892475, DCF = 0.38692076292882743
+Pca with m=3:
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.17461917562724014, DCF = 0.1799315156169995
+Model: NBG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.43433179723502313, DCF = 0.45910138248847926
+Model: NBG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.36453533026113677, DCF = 0.39500128008192525
+Pca with m=4:
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.17167498719918073, DCF = 0.17697132616487454
+Model: NBG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.431307603686636, DCF = 0.4629896313364055
+Model: NBG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3614151305683564, DCF = 0.39698540706605223
+Pca with m=5:
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.1736911162314388, DCF = 0.17498719918074757
+Model: NBG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.4340437788018433, DCF = 0.46601382488479265
+Model: NBG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3544706861239119, DCF = 0.3930171530977983
+Pca with m=6:
+Model: NBG, Application Point: (p1=0.5, Cfn=1, Cfp=1)
+Min Dcf = 0.1726990527393753, DCF = 0.17799539170506912
+Model: NBG, Application Point: (p1=0.9, Cfn=1, Cfp=1)
+Min Dcf = 0.43591589861751157, DCF = 0.4511808755760369
+Model: NBG, Application Point: (p1=0.1, Cfn=1, Cfp=1)
+Min Dcf = 0.3534786226318484, DCF = 0.3920250896057347
+=========================================================
+Best configuration for MVG
+Prior: (0.5, 1, 1) -> MVG__PCA_6
+MinDCF: 0.13016833077316947
+Prior: (0.1, 1, 1) -> MVG__PCA_6
+MinDCF: 0.2629128264208909
+Prior: (0.9, 1, 1) -> MVG__PCA_6
+MinDCF: 0.34230990783410137
+=========================================================
+Best configuration for TMVG
+Prior: (0.5, 1, 1) -> TiedMVG__PCA_1
+MinDCF: 0.17690732206861237
+Prior: (0.1, 1, 1) -> TiedMVG__PCA_4
+MinDCF: 0.3609991039426523
+Prior: (0.9, 1, 1) -> TiedMVG__PCA_1
+MinDCF: 0.4341877880184332
+=========================================================
+Best configuration for NBG
+Prior: (0.5, 1, 1) -> NBG__PCA_2
+MinDCF: 0.1710189452124936
+Prior: (0.1, 1, 1) -> NBG__PCA_6
+MinDCF: 0.3534786226318484
+Prior: (0.9, 1, 1) -> NBG__PCA_4
+MinDCF: 0.431307603686636
+=========================================================
